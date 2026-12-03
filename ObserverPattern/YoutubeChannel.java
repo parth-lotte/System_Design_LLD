@@ -1,11 +1,14 @@
 package ObserverPattern;
 
-public class YoutbeChannel implements Subject {
+import java.util.ArrayList;
+import java.util.List;
+
+public class YoutubeChannel implements Subject {
     private String channelName;
     private List<Observer> subscribers;
     private String latestVideoTitle;
 
-    public YoutbeChannel(String channelName) {
+    public YoutubeChannel(String channelName) {
         this.channelName = channelName;
         this.subscribers = new ArrayList<>();
     }
